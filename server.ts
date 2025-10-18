@@ -4,10 +4,10 @@ import cors = require('cors');
 import connectDB = require('./config/Db.config');
 import router = require('./routes/userFeedbackRoutes');
 
-//.env stuffs
 dotenv.config();
 
 const app = express();
+//express middleware | common for all routes
 app.use(express.json());
 const PORT = process.env.PORT || 3000;
 app.use(cors({
