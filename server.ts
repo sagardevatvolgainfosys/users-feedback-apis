@@ -4,7 +4,7 @@ import cors = require('cors');
 import connectDB = require('./config/Db.config');
 import router = require('./routes/userFeedbackRoutes');
 
-
+//.env stuffs
 dotenv.config();
 
 const app = express();
